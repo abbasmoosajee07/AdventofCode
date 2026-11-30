@@ -4,12 +4,13 @@ from challenge_utils import ScriptBuilder
 
 # Constants
 PROBLEM_NO = 1
-CHALLENGE = "2025"
+CHALLENGE = "2026"
 CHOSEN_LANGUAGE = "python"
 
 AUTHOR = "Abbas Moosajee"
 
 CONFIG_DICT = {
+    "2026": ("2026", "AOC_2026.json"),
     "2025": ("2025", "AOC_2025.json"),
     "2024": ("2024", "AOC_2024.json"),
     "2023": ("2023", "AOC_2023.json"),

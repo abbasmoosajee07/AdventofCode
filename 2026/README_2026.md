@@ -1,0 +1,7 @@
+# Advent of Code 2026 - Coding Challenge Summaries
+
+This repository contains coding solutions for the 2026 Advent of Code.
+![2026 Run Time](analysis/AOC_2026_log.png)
+## Day-by-Day Coding Overview
+
+1. **Day 1-**: *Python* |
