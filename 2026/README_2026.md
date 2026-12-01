@@ -4,4 +4,4 @@ This repository contains coding solutions for the 2026 Advent of Code.
 ![2026 Run Time](analysis/AOC_2026_log.png)
 ## Day-by-Day Coding Overview
 
-1. **Day 1-**: *Python* |
+1. **Day 1- Dusty Shed**: *Python* | Simple and easy, python's basic libraries are great
