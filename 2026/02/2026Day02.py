@@ -37,5 +37,16 @@ class Farmland:
 
         return steps
 
-data1 = ["roygbvroygbvroygbv"]
+    def maxed_moves(self) -> int:
+        order= self.farm
+        line = self.prog
+        distance = len(order) * len(line) - len(order) + 1
+        reversed_sort_order = order[1:] + order[0]
+        for color in reversed_sort_order:
+            if color in line:
+                break
+            distance += 1
+        return distance
+
 print("Part 1:", Farmland(data[0]).move_robot())
+print("Part 2:", Farmland(data[0]).maxed_moves())

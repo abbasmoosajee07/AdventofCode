@@ -5,4 +5,4 @@ This repository contains coding solutions for the 2026 Advent of Code.
 ## Day-by-Day Coding Overview
 
 1. **Day 1- Dusty Shed**: *Python* | Simple and easy, python's basic libraries are great
-2. **Day 2- Fulminating Farmland**: *Python* | Simplish P1, working on P2
+2. **Day 2- Fulminating Farmland**: *Python* | Simplish P1, P2 is simpler if you dont try working out all permutations
